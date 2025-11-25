@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS en allemand</title>
+
+
+</head>
+<body>
+
+  <div class="erster-hintergrund">
+    <h1>German Style CSS</h1>
+    <h2>Diese Website ist auf Deutsch programmiert</h2>
+  </div>
+
+  <div class="Hauptinhalt">
+    <h3>Wie ist diese Website programmiert?</h3>
+
+    <div class="Zweiterinhalt">
+        <div class="Inhaltsbox">
+            <h4>Mit eine JSON Tabel</h4>
+            <pre><code>
+    const cssDictionary = {
+        "Hintergrundfarbe": "background-color",
+        "Farbe": "color",
+        "Schriftgrosse": "font-size",  // Schriftgröße
+        "Textausrichtung": "text-align",
+        "Anzeige": "display",
+        "Biegerichtung": "flex-direction",
+        "Elemente-ausrichten": "align-items",
+        ...
+            </code></pre>
+        </div>
+
+        <div class="Inhaltsbox">
+            <h4>Und hier ist das Ergebnis</h4>
+            <pre><code>
+    body {
+        Hintergrundfarbe: blau;
+        Farbe: rot;
+        Schriftfamilie: Arial;
+    }
+
+    h1{
+        Schriftgewicht: 1vw; 
+        Textausrichtung: Zentrum;
+    }
+            </code></pre>
+        </div>
+    </div>
+  </div>
+
+  
+
+  <script>
+    // Dictionnaire de traduction
+    const cssDictionary = {
+      "Hintergrundfarbe": "background-color",
+      "Farbe": "color",
+      "Schriftgrosse": "font-size",  // Schriftgröße
+      "Schriftfamilie": "font-family",
+      "Schriftgewicht": "font-weight",
+      "Textausrichtung": "text-align",
+      "Anzeige": "display",
+      "Biegerichtung": "flex-direction",
+      "den_Inhalt_begrunden": "justify-content",  // den-Inhalt-begründen
+      "Elemente_ausrichten": "align-items",
+      "Polsterung": "padding",
+      "obere_Polsterung": "padding-top",
+      "untere_Polsterung": "padding-bottom",
+      "linke_Polsterung": "padding-left",
+      "rechte_Polsterung": "padding-right",
+      "Marge": "margin",
+      "obere_Marge": "margin-top",
+      "untere_Marge": "margin-bottom",
+      "linke_Marge": "margin-left",
+      "rechte_Marge": "margin-right",
+      "Hintergrundbild": "background-image",
+      "Hintergrundgrosse": "background-size",  // Hintergrundgröße
+      "Breite": "width",
+      "Hohe": "height",   // Höhe
+      "Rand": "border",
+      "Randradius": "border-radius",
+      "Randfarbe": "border-color",
+      
+    };
+
+    const valueDictionary = {
+      "blau": "blue",
+      "rot": "red",
+      "grün": "green",
+      "weiss": "white",
+      "Zentrum": "center",
+      "Spalte": "column",
+      "Zeile": "row",
+      "Raum-zwischen": "space-between",
+      "Raum-um": "space-around",
+      "Regelmassiger_Raum": "space-evenly", // Regelmäßiger-Raum
+      "bedeckt": "cover",
+
+    };
+
+    // Fonction de traduction
+    function translateGermanCSS(germanCSS) {
+      return germanCSS.replace(/(\w+):\s*([^;]+);/g, (match, prop, value) => {
+        const translatedProp = cssDictionary[prop] || prop;
+        const translatedValue = valueDictionary[value.trim()] || value.trim();
+        return `${translatedProp}: ${translatedValue};`;
+      });
+    }
+
+    // Exemple de style en "allemand"
+    const germanStyle = `
+
+    body{
+    Marge: 0;
+    Polsterung: 0;
+    }
+
+    .erster-hintergrund{
+    Breite: 100%;
+    Hohe: 80vh;
+    Hintergrundbild: url('assets/tech-grund.png');
+    Hintergrundgrosse: bedeckt;
+    Schriftfamilie: Arial;
+    obere_Polsterung: 10vw; 
+    }
+
+   
+
+    h1{
+    Marge: 0;
+    Polsterung: 0;
+    linke_Polsterung: 3vw;
+    Farbe: weiss;
+    Schriftgrosse: 4vw;
+    }
+
+
+    h2{
+    obere_Marge: 1.5vw;
+    Polsterung: 0;
+    linke_Polsterung: 3vw;
+    Farbe: weiss;
+    Schriftgrosse: 2vw;
+    }
+
+    .Hauptinhalt{
+    Hintergrundfarbe: #344147;
+    Schriftfamilie: Arial;
+    }
+
+    h3{
+    Marge: 0;
+    obere_Polsterung: 2vw;
+    Textausrichtung: Zentrum;
+    Farbe: weiss;
+    Schriftgrosse: 1.5vw;
+    }
+
+    .Zweiterinhalt{
+    Anzeige: flex;
+    Biegerichtung: Zeile;
+    den_Inhalt_begrunden: Regelmassiger_Raum;
+    untere_Polsterung: 10vw;
+    }
+
+
+    .Inhaltsbox{
+    Hintergrundfarbe: #55656C;
+    Rand: solid 1px #99A5AA;
+    Randradius: 2vw;
+    Polsterung: 2vw;
+    Anzeige: flex;
+    Biegerichtung: Spalte;
+    Elemente_ausrichten: Zentrum;
+    obere_Marge: 6vw;
+    Farbe: weiss;
+    transition: 1s;
+    }
+
+
+    .Inhaltsbox h4{
+    Schriftgrosse: 1.2vw;
+    Schriftgewicht: 200;
+    }
+
+    .Inhaltsbox pre{
+    Schriftgrosse: 1vw;
+    Farbe: #6DBEE5;
+    Hintergrundfarbe: #1E2224;
+    Polsterung: 1vw;
+    Randradius: 2vw;
+    }
+
+    `;
+
+    // Traduction
+    const translatedStyle = translateGermanCSS(germanStyle);
+
+    // Injection dans la page
+    const styleTag = document.createElement("style");
+    styleTag.textContent = translatedStyle;
+    document.head.appendChild(styleTag);
+  </script>
+</body>
+</html>
