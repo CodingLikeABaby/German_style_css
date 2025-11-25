@@ -53,7 +53,7 @@
   
 
   <script>
-    // Dictionnaire de traduction
+    // Translation dictionary
     const cssDictionary = {
       "Hintergrundfarbe": "background-color",
       "Farbe": "color",
@@ -100,7 +100,7 @@
 
     };
 
-    // Fonction de traduction
+    // Translation function
     function translateGermanCSS(germanCSS) {
       return germanCSS.replace(/(\w+):\s*([^;]+);/g, (match, prop, value) => {
         const translatedProp = cssDictionary[prop] || prop;
@@ -109,7 +109,7 @@
       });
     }
 
-    // Exemple de style en "allemand"
+    // German style example
     const germanStyle = `
 
     body{
@@ -195,10 +195,10 @@
 
     `;
 
-    // Traduction
+    // Translation
     const translatedStyle = translateGermanCSS(germanStyle);
 
-    // Injection dans la page
+    // Injecting of css into the page
     const styleTag = document.createElement("style");
     styleTag.textContent = translatedStyle;
     document.head.appendChild(styleTag);
