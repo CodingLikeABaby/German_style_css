@@ -8,6 +8,27 @@ Here is some code that uses key value tables to translate certain German CSS key
 This allows us to write the main part of our CSS code in German and have it executed correctly by the browser. 
 
 
+
+## Quick example
+
+Normal version (English)
+```css
+item {
+  background-color: blue;
+  text-align: center;
+  color: white;
+}
+```
+
+Modified version (German)
+```css
+item {
+  Hinterfrundfarbe: blau;
+  Textausrichtung: Zentrum;
+  Farbe: weiss;  /* Because we cannot use "ß" in this version */
+}
+```
+
 ## Can we use other languages ?
 
 Of course, we can use any language with a little translation. We just need to modify the tables with our new words.
